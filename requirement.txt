@@ -1,0 +1,11 @@
+# Cài:  python -m pip install -r requirements.txt
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.3
+openpyxl>=3.1        # pandas cần để đọc/ghi file Excel (.xlsx)
+
+# Chỉ cần nếu muốn mở notebook bằng Jupyter (không bắt buộc, chạy file .py trong PyCharm vẫn đủ):
+# notebook

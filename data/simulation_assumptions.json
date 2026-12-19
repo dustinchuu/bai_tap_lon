@@ -1,0 +1,296 @@
+{
+  "CANH_BAO": "DỮ LIỆU GIẢ LẬP. Kết luận từ dữ liệu này phản ánh các giả định dưới đây, không phải bằng chứng thực tế.",
+  "tham_so": {
+    "so_thuong_hieu": 12,
+    "seed": 42,
+    "muc_du_lieu_ban": 0.03,
+    "ngay_bat_dau": "2023-12-01",
+    "so_thang": 36,
+    "so_thang_tuong_lai_trong_lich": 12,
+    "followers_tham_chieu": 50000,
+    "size_exponent": -0.12,
+    "do_co_gian_ngan_sach": 0.12,
+    "ngan_sach_tham_chieu_mvnd": 6.0,
+    "xac_suat_bai_bung_no": 0.03,
+    "mua_vu_theo_thang": {
+      "1": 1.02,
+      "2": 1.03,
+      "5": 0.97,
+      "6": 0.95,
+      "7": 0.93,
+      "8": 0.96,
+      "11": 1.05,
+      "12": 1.08
+    },
+    "mua_vu_ngan_sach": {
+      "1": 1.2,
+      "2": 1.3,
+      "7": 0.8,
+      "11": 1.5,
+      "12": 1.6
+    }
+  },
+  "nen_tang": {
+    "Facebook": {
+      "median_er_full": 0.15,
+      "calibration": "Socialinsider 2026: 0.15%",
+      "comments_per_like": 0.06,
+      "shares_per_like": 0.12,
+      "likes_per_view": 0.03,
+      "observes_shares": true,
+      "views_formats": [
+        "video",
+        "reel"
+      ],
+      "formats": {
+        "photo": [
+          0.35,
+          1.2
+        ],
+        "video": [
+          0.2,
+          1.0
+        ],
+        "reel": [
+          0.15,
+          1.1
+        ],
+        "link": [
+          0.2,
+          0.7
+        ],
+        "text": [
+          0.1,
+          0.8
+        ]
+      },
+      "hour_peaks": [
+        [
+          20,
+          2.0,
+          0.35
+        ],
+        [
+          12,
+          1.5,
+          0.15
+        ]
+      ],
+      "weekend_mult": 1.1,
+      "hashtag_effect": -0.01,
+      "question_mult": 1.1,
+      "posts_per_month": 11,
+      "followers_ratio": 1.0,
+      "monthly_growth": 0.0,
+      "noise_sigma": 0.55,
+      "budget_share": 0.3
+    },
+    "Instagram": {
+      "median_er_full": 0.5,
+      "calibration": "Socialinsider 2026: 0.48%",
+      "comments_per_like": 0.04,
+      "shares_per_like": 0.1,
+      "likes_per_view": 0.04,
+      "observes_shares": true,
+      "views_formats": [
+        "reel"
+      ],
+      "formats": {
+        "photo": [
+          0.25,
+          0.8
+        ],
+        "carousel": [
+          0.35,
+          1.0
+        ],
+        "reel": [
+          0.4,
+          1.8
+        ]
+      },
+      "hour_peaks": [
+        [
+          20,
+          2.0,
+          0.4
+        ],
+        [
+          12,
+          1.5,
+          0.2
+        ]
+      ],
+      "weekend_mult": 1.05,
+      "hashtag_effect": 0.04,
+      "question_mult": 1.05,
+      "posts_per_month": 11,
+      "followers_ratio": 0.8,
+      "monthly_growth": 0.005,
+      "noise_sigma": 0.5,
+      "budget_share": 0.25
+    },
+    "TikTok": {
+      "median_er_full": 3.0,
+      "calibration": "Socialinsider 2026: 3.70% (2025), 2.50% (2026)",
+      "comments_per_like": 0.03,
+      "shares_per_like": 0.06,
+      "likes_per_view": 0.025,
+      "observes_shares": true,
+      "views_formats": [
+        "video",
+        "photo"
+      ],
+      "formats": {
+        "video": [
+          0.85,
+          1.0
+        ],
+        "photo": [
+          0.15,
+          0.7
+        ]
+      },
+      "hour_peaks": [
+        [
+          21,
+          2.5,
+          0.45
+        ]
+      ],
+      "weekend_mult": 1.15,
+      "hashtag_effect": 0.02,
+      "question_mult": 1.05,
+      "posts_per_month": 14,
+      "followers_ratio": 1.5,
+      "monthly_growth": 0.04,
+      "noise_sigma": 0.8,
+      "budget_share": 0.25
+    },
+    "YouTube": {
+      "median_er_full": 0.25,
+      "calibration": "KHÔNG có trong benchmark Socialinsider. Giả định của tác giả, tham khảo thô một số liệu ngành làm đẹp của Dash Social (~0.2% trên người đăng ký): độ tin cậy THẤP",
+      "comments_per_like": 0.03,
+      "shares_per_like": 0.05,
+      "likes_per_view": 0.01,
+      "observes_shares": false,
+      "views_formats": [
+        "short",
+        "medium",
+        "long",
+        "live"
+      ],
+      "formats": {
+        "short": [
+          0.3,
+          1.0
+        ],
+        "medium": [
+          0.35,
+          1.1
+        ],
+        "long": [
+          0.28,
+          0.9
+        ],
+        "live": [
+          0.07,
+          0.8
+        ]
+      },
+      "hour_peaks": [
+        [
+          19,
+          2.5,
+          0.3
+        ]
+      ],
+      "weekend_mult": 1.2,
+      "hashtag_effect": 0.0,
+      "question_mult": 1.03,
+      "posts_per_month": 5,
+      "followers_ratio": 0.5,
+      "monthly_growth": 0.01,
+      "noise_sigma": 0.5,
+      "budget_share": 0.1
+    },
+    "X": {
+      "median_er_full": 0.1,
+      "calibration": "Socialinsider 2026: 0.12%",
+      "comments_per_like": 0.08,
+      "shares_per_like": 0.15,
+      "likes_per_view": 0.012,
+      "observes_shares": true,
+      "views_formats": [
+        "text",
+        "photo",
+        "video",
+        "link",
+        "gif"
+      ],
+      "formats": {
+        "text": [
+          0.4,
+          1.2
+        ],
+        "photo": [
+          0.25,
+          1.0
+        ],
+        "video": [
+          0.15,
+          0.9
+        ],
+        "link": [
+          0.15,
+          0.7
+        ],
+        "gif": [
+          0.05,
+          1.1
+        ]
+      },
+      "hour_peaks": [
+        [
+          9,
+          1.5,
+          0.25
+        ],
+        [
+          18,
+          1.5,
+          0.2
+        ]
+      ],
+      "weekend_mult": 0.85,
+      "hashtag_effect": 0.01,
+      "question_mult": 1.1,
+      "posts_per_month": 17,
+      "followers_ratio": 0.4,
+      "monthly_growth": -0.002,
+      "noise_sigma": 0.6,
+      "budget_share": 0.1
+    }
+  },
+  "nguon_hieu_chuan": [
+    "Socialinsider, 2026 Social Media Benchmarks (70 triệu bài đăng): tỷ lệ tương tác trên người theo dõi năm 2025 TikTok 3.70%, Instagram 0.48%, Facebook 0.15%, X 0.12%.",
+    "Emplifi, 2026 Social Media Benchmarks: TikTok tăng người theo dõi nhanh nhất, X và Facebook gần như đi ngang (nhận định định tính, tốc độ cụ thể trong dữ liệu là giả định).",
+    "Dash Social, 2026 Social Media Benchmark Report: Reels có tỷ lệ tương tác cao gần gấp đôi carousel trên Instagram.",
+    "Buffer, 2026 benchmarks: dạng bài tốt nhất trên Facebook là ảnh, trên X là văn bản."
+  ],
+  "cac_gia_dinh_khong_co_benchmark": [
+    "Mức tương tác nền của YouTube",
+    "Tốc độ tăng người theo dõi mỗi tháng",
+    "Mùa vụ theo tháng",
+    "Hệ số sự kiện (Tết, 11.11, Giáng sinh...)",
+    "Độ co giãn của tương tác theo ngân sách quảng cáo (0.12)",
+    "Phân bổ ngân sách giữa các nền tảng",
+    "Khung giờ vàng",
+    "Hiệu ứng cuối tuần",
+    "Hiệu ứng hashtag",
+    "Hiệu ứng câu hỏi",
+    "Hiệu ứng quy mô tài khoản",
+    "Tỷ lệ comment/share trên like",
+    "Tỷ lệ like trên lượt xem"
+  ]
+}

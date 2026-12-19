@@ -1,0 +1,290 @@
+[
+ {
+  "month":"2023-12",
+  "event":"12.12 và Giáng sinh",
+  "event_multiplier":1.08,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-01",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2024-02",
+  "event":"Tết Nguyên Đán + Valentine 14\/2",
+  "event_multiplier":1.1648,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-03",
+  "event":"Quốc tế Phụ nữ 8\/3",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-04",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-05",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-06",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2024-07",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2024-08",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2024-09",
+  "event":"Quốc khánh 2\/9",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-10",
+  "event":"Phụ nữ Việt Nam 20\/10",
+  "event_multiplier":1.04,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-11",
+  "event":"11.11 và Black Friday",
+  "event_multiplier":1.1,
+  "is_holiday":1
+ },
+ {
+  "month":"2024-12",
+  "event":"12.12 và Giáng sinh",
+  "event_multiplier":1.08,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-01",
+  "event":"Tết Nguyên Đán",
+  "event_multiplier":1.12,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-02",
+  "event":"Valentine 14\/2",
+  "event_multiplier":1.04,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-03",
+  "event":"Quốc tế Phụ nữ 8\/3",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-04",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-05",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-06",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2025-07",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2025-08",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2025-09",
+  "event":"Quốc khánh 2\/9",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-10",
+  "event":"Phụ nữ Việt Nam 20\/10",
+  "event_multiplier":1.04,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-11",
+  "event":"11.11 và Black Friday",
+  "event_multiplier":1.1,
+  "is_holiday":1
+ },
+ {
+  "month":"2025-12",
+  "event":"12.12 và Giáng sinh",
+  "event_multiplier":1.08,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-01",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2026-02",
+  "event":"Tết Nguyên Đán + Valentine 14\/2",
+  "event_multiplier":1.1648,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-03",
+  "event":"Quốc tế Phụ nữ 8\/3",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-04",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-05",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-06",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2026-07",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2026-08",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2026-09",
+  "event":"Quốc khánh 2\/9",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-10",
+  "event":"Phụ nữ Việt Nam 20\/10",
+  "event_multiplier":1.04,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-11",
+  "event":"11.11 và Black Friday",
+  "event_multiplier":1.1,
+  "is_holiday":1
+ },
+ {
+  "month":"2026-12",
+  "event":"12.12 và Giáng sinh",
+  "event_multiplier":1.08,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-01",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2027-02",
+  "event":"Tết Nguyên Đán + Valentine 14\/2",
+  "event_multiplier":1.1648,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-03",
+  "event":"Quốc tế Phụ nữ 8\/3",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-04",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-05",
+  "event":"Lễ 30\/4 - 1\/5",
+  "event_multiplier":1.02,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-06",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2027-07",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2027-08",
+  "event":"Không có",
+  "event_multiplier":1.0,
+  "is_holiday":0
+ },
+ {
+  "month":"2027-09",
+  "event":"Quốc khánh 2\/9",
+  "event_multiplier":1.03,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-10",
+  "event":"Phụ nữ Việt Nam 20\/10",
+  "event_multiplier":1.04,
+  "is_holiday":1
+ },
+ {
+  "month":"2027-11",
+  "event":"11.11 và Black Friday",
+  "event_multiplier":1.1,
+  "is_holiday":1
+ }
+]
